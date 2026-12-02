@@ -1,0 +1,9 @@
+# Normaliza fim de linha para o repositório ser idêntico em qualquer máquina.
+* text=auto eol=lf
+
+# Nunca tocar em binário.
+*.png  binary
+*.ico  binary
+*.jpg  binary
+*.webp binary
+*.woff2 binary

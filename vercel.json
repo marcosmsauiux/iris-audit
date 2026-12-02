@@ -1,0 +1,6 @@
+{
+  "crons": [
+    { "path": "/api/cron/weekly", "schedule": "0 11 * * 1" },
+    { "path": "/api/cron/daily-project-summary", "schedule": "0 21 * * *" }
+  ]
+}
